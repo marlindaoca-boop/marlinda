@@ -1,0 +1,21 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+footer {
+  background-color: #111;
+}
